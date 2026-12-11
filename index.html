@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mayank Sankhla – Software Engineer, Backend and AI Systems</title>
+<meta name="claude:search" content="Portfolio of Mayank Sankhla, a software engineer with 5+ years of backend experience in Java and Spring Boot, now studying AI/ML systems. Shows skills, projects, experience timeline and contact links, with an SDE/AI project toggle and light/dark mode. Also known as a resume website.">
+<meta name="description" content="Mayank Sankhla: software engineer with 5+ years in Java and Spring Boot backends. Skills, projects, experience and contact.">
+<meta name="theme-color" content="#0f172a">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f172a;--panel:rgba(148,163,184,.06);--ink:#e2e8f0;--muted:#94a3b8;--line:rgba(148,163,184,.18);--accent:#5eead4;--accent-ink:#0f172a;--chip:rgba(45,212,191,.12);--spot:rgba(94,234,212,.07);color-scheme:dark;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f8fafc;--panel:#FFFFFF;--ink:#0f172a;--muted:#475569;--line:#dbe3ee;--accent:#0f766e;--accent-ink:#FFFFFF;--chip:rgba(13,148,136,.1);--spot:rgba(15,118,110,.07);color-scheme:light}}
+:root[data-theme="light"]{--bg:#f8fafc;--panel:#FFFFFF;--ink:#0f172a;--muted:#475569;--line:#dbe3ee;--accent:#0f766e;--accent-ink:#FFFFFF;--chip:rgba(13,148,136,.1);--spot:rgba(15,118,110,.07);color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;transition:background .2s,color .2s}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:300px 1fr;gap:64px}
+aside{position:sticky;top:0;align-self:start;height:100vh;padding:56px 0 32px;display:flex;flex-direction:column}
+h1{font-size:2.1rem;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+.role{font-size:1.05rem;font-weight:500;margin:0 0 14px}
+.pitch{color:var(--muted);margin:0 0 24px;font-size:.97rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;font-weight:600;font-size:.92rem;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{text-decoration:none;opacity:.9}
+.btn.ghost:hover{background:var(--chip);text-decoration:none}
+nav a{display:block;padding:5px 0;color:var(--muted);font-weight:500;font-size:.95rem;border-left:2px solid transparent;padding-left:12px}
+nav a:hover,nav a.on{color:var(--ink);border-left-color:var(--accent);text-decoration:none}
+.side-foot{margin-top:auto;display:flex;gap:16px;align-items:center;font-size:.9rem}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit;font-size:.85rem;cursor:pointer}
+main{padding:56px 0 80px}
+section{margin-bottom:56px}
+h2{font-size:1.25rem;margin:0 0 18px;letter-spacing:-.01em}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.fact b{display:block;font-size:1.4rem;line-height:1.2}
+.fact span{color:var(--muted);font-size:.88rem}
+.skills{display:grid;gap:14px}
+.skills div{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:baseline}
+.skills dt{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);border-radius:6px;padding:2px 10px;font-size:.88rem}
+.filters{display:flex;gap:8px;margin:-6px 0 16px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:.88rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:14px}
+.proj[hidden]{display:none}
+.proj h3{margin:0 0 4px;font-size:1.08rem}
+.proj p{margin:6px 0}
+.result{font-weight:600}
+.proj .chips{margin:10px 0}
+.links a{margin-right:16px;font-weight:600;font-size:.92rem}
+.job{display:grid;grid-template-columns:130px 1fr;gap:12px;margin-bottom:22px}
+.job time{color:var(--muted);font-size:.9rem}
+.job h3{margin:0;font-size:1.02rem}
+.job ul{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.contact p{margin:4px 0}
+.note{font-size:.85rem;color:var(--muted);margin-top:40px}
+.skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;align-items:start}
+.skcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.skcard h3{margin:0 0 12px;font-size:1rem}
+.skcard ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.skcard li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.93rem}
+.lv{display:block;width:84px;height:8px;border-radius:99px;background:linear-gradient(to right,var(--accent) calc(var(--n)*20%),var(--line) 0)}
+.skcard .chips{margin-top:2px}
+.legend{font-size:.82rem;color:var(--muted);margin:10px 0 0}
+.sub{font-size:1.05rem;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+.sub:first-of-type{margin-top:0}
+.tl{position:relative;margin:0;padding:0 0 0 34px;list-style:none}
+.tl:before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{position:relative;margin-bottom:20px}
+.tl .dot{position:absolute;left:-34px;top:0;width:28px;height:28px;border-radius:50%;background:var(--panel);border:2px solid var(--accent);display:grid;place-items:center;font-size:.8rem}
+.tl .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tl time{font-size:.82rem;font-weight:600;color:var(--accent)}
+.tl h3{margin:2px 0 0;font-size:1.02rem}
+.tl .org{color:var(--muted);font-size:.9rem}
+.tl ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cc{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);transition:border-color .15s,transform .15s}
+a.cc:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none}
+.cc .em{font-size:1.6rem;line-height:1}
+.cc b{display:block;font-size:.95rem}
+.cc span{color:var(--muted);font-size:.88rem;word-break:break-word}
+.hi{font-size:1.05rem;margin:0 0 16px}
+.seg{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel);margin:0 0 18px}
+.seg button{border:0;background:transparent;padding:7px 20px;font-weight:600}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pgrid .proj{margin:0;display:flex;flex-direction:column}
+.pgrid .proj[hidden]{display:none}
+.pgrid .links{margin-top:auto;padding-top:6px}
+.where{color:var(--muted);font-size:.88rem}
+.ptile{width:40px;height:40px;border-radius:10px;background:var(--chip);display:grid;place-items:center;font-size:1.3rem;margin-bottom:12px}
+@media (prefers-reduced-motion:no-preference){.pgrid .proj{animation:pin .25s ease-out}@keyframes pin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+@media (max-width:820px){.pgrid{grid-template-columns:1fr}}
+@media (max-width:820px){.skgrid,.cgrid{grid-template-columns:1fr}}
+@media (max-width:820px){
+  .wrap{display:block;padding:0 20px}
+  aside{position:static;height:auto;padding:36px 0 8px}
+  nav{display:none}
+  .side-foot{margin-top:8px}
+  main{padding-top:24px}
+  .facts{grid-template-columns:1fr}
+  .skills div,.job{grid-template-columns:1fr;gap:4px}
+}
+@media print{aside nav,.theme,.filters{display:none}.wrap{display:block}aside{position:static;height:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.spot{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px at var(--x,50%) var(--y,0px),var(--spot),transparent 80%)}
+.wrap{position:relative;z-index:1;max-width:1180px;grid-template-columns:minmax(280px,380px) 1fr;gap:80px}
+h1{font-size:2.8rem;font-weight:700}
+.role{font-size:1.15rem}
+.pitch{max-width:20rem}
+nav a{display:flex;align-items:center;gap:14px;border-left:0;padding:6px 0;font-weight:600}
+nav a:before{content:"";width:32px;height:1px;background:var(--muted);transition:width .2s,background .2s}
+nav a:hover,nav a.on{border-left:0}
+nav a:hover:before,nav a.on:before{width:64px;background:var(--ink)}
+.chip{border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:500;color:var(--accent)}
+.fact b{color:var(--accent)}
+.tl .dot{background:var(--bg)}
+.proj,.skcard,.tl .card,.cc,.fact{background:var(--panel);transition:opacity .2s,border-color .2s,background .2s}
+.proj:hover,.skcard:hover,.tl .card:hover{border-color:var(--accent)}
+.proj h3{transition:color .2s}
+.proj:hover h3{color:var(--accent)}
+@media (hover:hover){.pgrid:hover .proj:not(:hover),.skgrid:hover .skcard:not(:hover),.tl:hover .card:not(:hover),.cgrid:hover .cc:not(:hover){opacity:.55}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <h1>Mayank Sankhla</h1>
+  <p class="role">Software Engineer · Backend &amp; AI systems</p>
+  <p class="pitch">5+ years building secure, scalable backend and transaction systems in Java and Spring Boot. Now studying AI/ML systems at the University of Minnesota.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:mayanksankhla221@gmail.com">Email me</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/mayanksankhla" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/MAYANK221B" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="side-foot">
+    <span>📍 Minneapolis, MN</span>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+  </div>
+</aside>
+
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m a software engineer who builds secure, scalable backend and transaction processing systems using Java, Spring Boot, relational databases and distributed systems. I’ve worked on REST APIs, caching, CI/CD and cloud deployments in payments and retail.</p>
+    <p>I’m pursuing an MS in Computer Science at the University of Minnesota, focused on backend engineering and AI/ML systems.</p>
+    <div class="facts">
+      <div class="fact"><b>5+ years</b><span>Backend engineering</span></div>
+      <div class="fact"><b>~2M / month</b><span>Consent-linked transactions supported</span></div>
+      <div class="fact"><b>200+</b><span>Institutions onboarded with my tooling</span></div>
+    </div>
+  </section>
+
+  <section id="skills"><h2>Skills</h2><div class="skgrid"><div class="skcard"><h3>🧑‍💻 Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Shell scripting</span></div></div><div class="skcard"><h3>⚙️ Backend</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring Batch</span><span class="chip">Hibernate/JPA</span><span class="chip">REST APIs</span><span class="chip">Microservices</span></div></div><div class="skcard"><h3>🗄️ Databases &amp; messaging</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Oracle SQL</span><span class="chip">Redis</span><span class="chip">Kafka</span></div></div><div class="skcard"><h3>🤖 AI/ML</h3><div class="chips"><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">RAG</span><span class="chip">LLM integration</span><span class="chip">Embeddings</span><span class="chip">Vector search</span></div></div><div class="skcard"><h3>☁️ Cloud &amp; DevOps</h3><div class="chips"><span class="chip">GCP</span><span class="chip">GitHub Actions</span><span class="chip">CI/CD</span><span class="chip">Linux</span><span class="chip">Maven</span><span class="chip">Gradle</span></div></div><div class="skcard"><h3>🔐 Security &amp; testing</h3><div class="chips"><span class="chip">Spring Security</span><span class="chip">JWT / JWS / JWE</span><span class="chip">JUnit</span><span class="chip">Mockito</span><span class="chip">SonarQube</span></div></div></div></section>
+<section id="projects"><h2>Projects</h2><div class="filters seg" role="group" aria-label="Project category"><button type="button" data-f="sde" aria-pressed="true">💻 SDE</button><button type="button" data-f="ai" aria-pressed="false">🤖 AI</button></div><div class="pgrid"><article class="proj" data-t="sde"><div class="ptile">🛡️</div><h3>Consent Manager</h3><p>A consent management application aligned with India’s Digital Personal Data Protection (DPDP) Act, with auditable consent records.</p><p class="result">Result: supports about 2 million consent-linked transactions per month, with over 90% test coverage.</p><div class="chips"><span class="chip">Spring Boot</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">JWT/JWS/JWE</span></div><div class="links"><span class="where">PayU · Dec 2024 – Nov 2025</span></div></article><article class="proj" data-t="sde"><div class="ptile">💳</div><h3>Purchase Rewards Platform</h3><p>A transaction-based cashback platform that calculates and issues rewards from customer purchases, with Spring Batch pipelines for settlement reports and notifications.</p><p class="result">Result: automated reward settlement and customer notifications.</p><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Hibernate/JPA</span><span class="chip">Oracle SQL</span><span class="chip">Spring Batch</span></div><div class="links"><span class="where">NCR Voyix · 2020 – 2024</span></div></article><article class="proj" data-t="sde"><div class="ptile">🏦</div><h3>Institution Onboarding Automation</h3><p>Spring MVC tools that turned financial institution onboarding and deboarding into a single-click workflow.</p><p class="result">Result: supports 200+ institutions.</p><div class="chips"><span class="chip">Spring MVC</span><span class="chip">Java</span><span class="chip">Oracle SQL</span></div><div class="links"><span class="where">NCR Voyix · 2020 – 2024</span></div></article><article class="proj" data-t="sde"><div class="ptile">⚙️</div><h3>CI/CD on GCP</h3><p>Deployment pipelines that automate releases and configuration management.</p><p class="result">Result: automated deployments and configuration with GitHub Actions and shell scripts.</p><div class="chips"><span class="chip">GCP</span><span class="chip">GitHub Actions</span><span class="chip">Shell</span></div><div class="links"><span class="where">NCR Voyix · 2020 – 2024</span></div></article><article class="proj" data-t="ai" hidden><div class="ptile">🎓</div><h3>Acadence: AI Learning Platform</h3><p>An AI-powered academic platform that combines course materials, assignment evaluations and instructor feedback to give contextual help and find knowledge gaps. Built as two parts: a Spring Boot academic management system for onboarding, user management and the core backend, and a Python RAG service that powers the AI features.</p><p class="result">Status: in progress (graduate project).</p><div class="chips"><span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">Vector search</span><span class="chip">Spring Boot</span><span class="chip">Python</span><span class="chip">PostgreSQL</span></div><div class="links"><a href="https://github.com/MAYANK221B/academic-management-system" target="_blank" rel="noopener">Backend code</a><a href="https://github.com/MAYANK221B/acadence-rag" target="_blank" rel="noopener">RAG service code</a><span class="where">University of Minnesota</span></div></article><article class="proj" data-t="ai" hidden><div class="ptile">💬</div><h3>NLP Conversational Chatbot</h3><p>Extended an NLP-based chatbot with new intents and configurable administrative workflows using role-based access control.</p><p class="result">Result: added intents and admin workflows to a production chatbot.</p><div class="chips"><span class="chip">NLP</span><span class="chip">Java</span><span class="chip">RBAC</span></div><div class="links"><span class="where">NCR Voyix · 2020 – 2024</span></div></article></div></section>
+<section id="experience"><h2>Experience</h2><ol class="tl"><li><span class="dot">🎓</span><div class="card"><time>Expected 2028</time><h3>MS in Computer Science</h3><div class="org">University of Minnesota, Twin Cities</div><ul><li style="margin:0">Focus on backend engineering and AI/ML systems.</li><li style="margin:0">Building Acadence, an AI-powered learning platform.</li></ul></div></li><li><span class="dot">🚀</span><div class="card"><time>Dec 2024 – Nov 2025</time><h3>Senior Software Engineer</h3><div class="org">PayU · Bengaluru, India</div><ul><li style="margin:0">Built a DPDP-aligned consent manager supporting about 2M consent-linked transactions a month.</li><li style="margin:0">Secured services with JWT, JWS and JWE, and sped up consent checks with Redis caching.</li><li style="margin:0">Wrote JUnit tests with over 90% coverage and enforced SonarQube quality gates.</li></ul></div></li><li><span class="dot">💼</span><div class="card"><time>Sep 2020 – Aug 2024</time><h3>Software Engineer</h3><div class="org">NCR Voyix · Bengaluru, India</div><ul><li style="margin:0">Built a cashback rewards platform with Spring Boot, Hibernate/JPA and Oracle SQL.</li><li style="margin:0">Created Spring Batch pipelines and GCP CI/CD with GitHub Actions.</li><li style="margin:0">Automated onboarding for 200+ financial institutions and extended an NLP chatbot.</li></ul></div></li><li><span class="dot">📘</span><div class="card"><time>2020</time><h3>B.E. in Computer Science</h3><div class="org">Visvesvaraya Technological University</div><ul><li style="margin:0">Bachelor of Engineering in Computer Science.</li></ul></div></li></ol></section>
+<section id="contact" class="contact"><h2>Contact</h2><p class="hi">👋 Let’s talk about backend and AI/ML systems.</p><div class="cgrid"><a class="cc" href="mailto:mayanksankhla221@gmail.com"><span class="em">✉️</span><div><b>Email</b><span>mayanksankhla221@gmail.com</span></div></a><a class="cc" href="https://www.linkedin.com/in/mayanksankhla" target="_blank" rel="noopener"><span class="em">💼</span><div><b>LinkedIn</b><span>linkedin.com/in/mayanksankhla</span></div></a><a class="cc" href="https://github.com/MAYANK221B" target="_blank" rel="noopener"><span class="em">🐙</span><div><b>GitHub</b><span>github.com/MAYANK221B</span></div></a><div class="cc"><span class="em">📍</span><div><b>Location</b><span>Minneapolis, MN</span></div></div><div class="cc"><span class="em">🎓</span><div><b>Education</b><span>MS CS, University of Minnesota</span></div></div></div></section>
+</main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('theme').addEventListener('click',function(){
+    var t=root.getAttribute('data-theme');var dark=t?t==='dark':!matchMedia('(prefers-color-scheme: light)').matches;
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+  var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.proj');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    cards.forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.t!==b.dataset.f});
+  })});
+  var links=document.querySelectorAll('nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}
+    })},{rootMargin:'-30% 0px -60% 0px'});
+    document.querySelectorAll('section').forEach(function(s){io.observe(s)});
+  }
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var sp=document.createElement('div');sp.className='spot';document.body.appendChild(sp);
+    addEventListener('pointermove',function(e){sp.style.setProperty('--x',e.clientX+'px');sp.style.setProperty('--y',e.clientY+'px')});
+  }
+})();
+</script>
+</body>
+</html>
